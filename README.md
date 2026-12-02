@@ -26,7 +26,7 @@ React Native 및 TypeScript 기반 모바일 애플리케이션 개발 및 운�
 ## Education
 
 - SSAFY 16기
-- 국민대학교 경영정보학과
+- 국민대학교 비즈니스IT학과
 
 ## Technical Skills
 
